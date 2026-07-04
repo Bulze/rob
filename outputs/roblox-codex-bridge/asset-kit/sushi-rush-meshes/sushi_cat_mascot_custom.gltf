@@ -1,0 +1,84 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Roblox Codex Bridge"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "sushi_cat_mascot_custom"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "sushi_cat_mascot_custom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "sushi_cat_mascot_custom.bin",
+      "byteLength": 14856
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7896,
+      "byteLength": 6960,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 658,
+      "type": "VEC3",
+      "min": [
+        -1.0924999999999998,
+        -0.15500000000000003,
+        -1.14
+      ],
+      "max": [
+        1.0924999999999998,
+        2.9,
+        0.9025
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 3480,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        657
+      ]
+    }
+  ]
+}

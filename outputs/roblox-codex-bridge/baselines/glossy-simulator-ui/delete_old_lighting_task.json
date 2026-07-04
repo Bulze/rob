@@ -1,0 +1,14 @@
+{
+  "title": "Remove old simulator lighting runtime",
+  "notes": "Deletes obsolete lighting script that writes Lighting.Technology during Play; PirateWorldBuilder owns lighting now.",
+  "ops": [
+    {
+      "op": "deleteByName",
+      "name": "SimulatorLightingRuntime"
+    },
+    {
+      "op": "message",
+      "text": "Old SimulatorLightingRuntime removed."
+    }
+  ]
+}

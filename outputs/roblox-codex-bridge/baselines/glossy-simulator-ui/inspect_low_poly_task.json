@@ -1,0 +1,19 @@
+{
+  "title": "Inspect existing low-poly Toolbox pack",
+  "ops": [
+    {
+      "op": "deleteByName",
+      "name": "InspectLowPolyPack"
+    },
+    {
+      "op": "createScript",
+      "name": "InspectLowPolyPack",
+      "parent": "ServerScriptService",
+      "source": "local Workspace = game:GetService(\"Workspace\")\n\nlocal pack = Workspace:FindFirstChild(\"low polly pack 1\")\nif not pack then\n    warn(\"[PACK] low polly pack 1 not found\")\n    return\nend\n\nlocal printed = 0\nlocal function walk(parent, depth, path)\n    if depth > 4 or printed >= 700 then return end\n    for _, child in ipairs(parent:GetChildren()) do\n        if printed >= 700 then break end\n        local childPath = path .. \"/\" .. child.Name\n        if child:IsA(\"Model\") or child:IsA(\"Folder\") or child:IsA(\"Tool\") then\n            printed += 1\n            print(string.format(\"[PACK] %s | %s | children=%d\", childPath, child.ClassName, #child:GetChildren()))\n            walk(child, depth + 1, childPath)\n        end\n    end\nend\n\nprint(\"[PACK] BEGIN \" .. pack:GetFullName())\nwalk(pack, 1, pack.Name)\nprint(\"[PACK] END count=\" .. printed)\n"
+    },
+    {
+      "op": "message",
+      "text": "Low-poly pack inspector installed for one Play test."
+    }
+  ]
+}

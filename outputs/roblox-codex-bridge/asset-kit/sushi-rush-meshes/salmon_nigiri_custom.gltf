@@ -1,0 +1,84 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Roblox Codex Bridge"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "salmon_nigiri_custom"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "salmon_nigiri_custom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "salmon_nigiri_custom.bin",
+      "byteLength": 7032
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3744,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3744,
+      "byteLength": 3288,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 312,
+      "type": "VEC3",
+      "min": [
+        -2.135,
+        -0.525,
+        -1.125
+      ],
+      "max": [
+        2.135,
+        0.8128,
+        1.125
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 1644,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        311
+      ]
+    }
+  ]
+}

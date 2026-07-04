@@ -1,0 +1,20 @@
+{
+  "title": "Import official Synty weapon mesh pack",
+  "notes": "Attempts to import Roblox's official Synty Dungeon Weapons and Props pack as a visual source library. Gameplay scripts never come from Toolbox assets.",
+  "ops": [
+    {
+      "op": "deleteByName",
+      "name": "CodexSyntyWeaponLibrary"
+    },
+    {
+      "op": "insertAsset",
+      "assetId": 6933790012,
+      "name": "CodexSyntyWeaponLibrary",
+      "parent": "ServerStorage"
+    },
+    {
+      "op": "message",
+      "text": "Official Synty weapon mesh library imported into ServerStorage."
+    }
+  ]
+}

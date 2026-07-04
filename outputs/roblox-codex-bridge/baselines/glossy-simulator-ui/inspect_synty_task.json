@@ -1,0 +1,8 @@
+{
+  "title": "Inspect official Synty weapon names",
+  "ops": [
+    {"op": "deleteByName", "name": "InspectSyntyWeapons"},
+    {"op": "createScript", "name": "InspectSyntyWeapons", "parent": "ServerScriptService", "source": "local ServerStorage = game:GetService(\"ServerStorage\")\nlocal library = ServerStorage:FindFirstChild(\"CodexSyntyWeaponLibrary\")\nif not library then warn(\"[SYNTY] library missing\") return end\nprint(\"[SYNTY] BEGIN\")\nfor _, descendant in ipairs(library:GetDescendants()) do\n    local lowered = string.lower(descendant.Name)\n    if descendant:IsA(\"Model\") or descendant:IsA(\"MeshPart\") then\n        if string.find(lowered, \"sword\") or string.find(lowered, \"blade\") or string.find(lowered, \"axe\") or string.find(lowered, \"dagger\") or string.find(lowered, \"weapon\") then\n            local size = descendant:IsA(\"BasePart\") and descendant.Size or Vector3.zero\n            print(string.format(\"[SYNTY] %s | %s | %.2f %.2f %.2f\", descendant:GetFullName(), descendant.ClassName, size.X, size.Y, size.Z))\n        end\n    end\nend\nprint(\"[SYNTY] END\")"},
+    {"op": "message", "text": "Synty weapon inspector installed for one Play test."}
+  ]
+}

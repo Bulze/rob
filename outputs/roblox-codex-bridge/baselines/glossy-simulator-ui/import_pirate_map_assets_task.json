@@ -1,0 +1,30 @@
+{
+  "title": "Import safe low-poly map assets",
+  "notes": "Imports two public Creator Store model packs that report zero scripts. They are staged for inspection before the map builder uses them.",
+  "ops": [
+    {
+      "op": "deleteByName",
+      "name": "CodexLowPolyIslandAsset"
+    },
+    {
+      "op": "deleteByName",
+      "name": "CodexLowPolyPropPack"
+    },
+    {
+      "op": "insertAsset",
+      "assetId": 8274439477,
+      "name": "CodexLowPolyIslandAsset",
+      "parent": "Workspace"
+    },
+    {
+      "op": "insertAsset",
+      "assetId": 10768815975,
+      "name": "CodexLowPolyPropPack",
+      "parent": "Workspace"
+    },
+    {
+      "op": "message",
+      "text": "Safe low-poly map assets imported for the pirate world."
+    }
+  ]
+}

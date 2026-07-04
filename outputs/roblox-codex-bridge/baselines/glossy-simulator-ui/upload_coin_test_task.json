@@ -1,0 +1,12 @@
+{
+  "title": "Upload GUI coin PNG test",
+  "notes": "Verifies automatic Roblox image asset upload from the local plugin before uploading the full GUI pack.",
+  "ops": [
+    {
+      "op": "uploadImageAsset",
+      "name": "Codex GUI Coin Icon",
+      "description": "Glossy simulator GUI coin icon",
+      "uri": "rbxasset://textures/ui/RobloxCodex/coin-icon.png"
+    }
+  ]
+}

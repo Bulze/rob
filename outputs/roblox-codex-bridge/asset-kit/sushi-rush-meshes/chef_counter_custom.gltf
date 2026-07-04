@@ -1,0 +1,84 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Roblox Codex Bridge"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "chef_counter_custom"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "chef_counter_custom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "chef_counter_custom.bin",
+      "byteLength": 2424
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1296,
+      "byteLength": 1128,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 108,
+      "type": "VEC3",
+      "min": [
+        -2.95,
+        0.0,
+        -1.0
+      ],
+      "max": [
+        2.95,
+        2.275,
+        0.7
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 564,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        107
+      ]
+    }
+  ]
+}

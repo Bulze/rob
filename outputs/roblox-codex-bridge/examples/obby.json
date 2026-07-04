@@ -1,0 +1,56 @@
+{
+  "title": "Create simple obby starter",
+  "notes": "A small Roblox obstacle-course starter generated through the Codex bridge.",
+  "ops": [
+    {
+      "op": "clearWorkspace",
+      "confirm": true
+    },
+    {
+      "op": "createPart",
+      "name": "StartPlatform",
+      "position": [0, 1, 0],
+      "size": [16, 1, 16],
+      "color": "#22c55e",
+      "anchored": true
+    },
+    {
+      "op": "createPart",
+      "name": "JumpPad1",
+      "position": [0, 3, -18],
+      "size": [10, 1, 10],
+      "color": "#38bdf8",
+      "anchored": true
+    },
+    {
+      "op": "createPart",
+      "name": "JumpPad2",
+      "position": [12, 5, -34],
+      "size": [8, 1, 8],
+      "color": "#facc15",
+      "anchored": true
+    },
+    {
+      "op": "createPart",
+      "name": "FinishPlatform",
+      "position": [0, 7, -52],
+      "size": [18, 1, 18],
+      "color": "#a855f7",
+      "anchored": true
+    },
+    {
+      "op": "createPart",
+      "name": "Hazard",
+      "position": [0, 2, -34],
+      "size": [20, 1, 4],
+      "color": "#ef4444",
+      "anchored": true
+    },
+    {
+      "op": "createScript",
+      "name": "CodexWelcome",
+      "parent": "ServerScriptService",
+      "source": "print('Codex bridge generated this Roblox place.')"
+    }
+  ]
+}

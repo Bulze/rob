@@ -1,0 +1,84 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Roblox Codex Bridge"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "sushi_roll_custom"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "sushi_roll_custom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "sushi_roll_custom.bin",
+      "byteLength": 9648
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5040,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5040,
+      "byteLength": 4608,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 420,
+      "type": "VEC3",
+      "min": [
+        -1.4,
+        -0.64,
+        -1.4
+      ],
+      "max": [
+        1.4,
+        0.8144,
+        1.4
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 2304,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        419
+      ]
+    }
+  ]
+}

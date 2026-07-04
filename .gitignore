@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+
+# Local credentials and runtime bridge state
+.env
+.env.*
+!.env.example
+outputs/roblox-codex-bridge/bridge_config.json
+outputs/roblox-codex-bridge/bridge_state.json*
+
+# Local packaging/install artifacts
+outputs/roblox-codex-bridge.zip
+work/
+*.dmg

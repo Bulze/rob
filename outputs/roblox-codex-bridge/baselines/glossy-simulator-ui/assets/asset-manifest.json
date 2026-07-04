@@ -1,0 +1,78 @@
+{
+  "coin": {
+    "file": "coin-icon.png",
+    "robloxAssetId": ""
+  },
+  "gem": {
+    "file": "gem-icon.png",
+    "robloxAssetId": ""
+  },
+  "shop": {
+    "file": "shop-icon.png",
+    "robloxAssetId": ""
+  },
+  "settings": {
+    "file": "settings-icon.png",
+    "robloxAssetId": ""
+  },
+  "upgrades": {
+    "file": "upgrades-icon.png",
+    "robloxAssetId": ""
+  },
+  "bag": {
+    "file": "bag-icon.png",
+    "robloxAssetId": ""
+  },
+  "navButtonGreen": {
+    "file": "nav-button-green-matched.png",
+    "robloxAssetId": ""
+  },
+  "navButtonRed": {
+    "file": "nav-button-red-matched.png",
+    "robloxAssetId": ""
+  },
+  "navButtonBlue": {
+    "file": "nav-button-blue-matched.png",
+    "robloxAssetId": ""
+  },
+  "navButtonGold": {
+    "file": "nav-button-gold-matched.png",
+    "robloxAssetId": ""
+  },
+  "panelBlue": {
+    "file": "panel-blue.png",
+    "robloxAssetId": ""
+  },
+  "panelRed": {
+    "file": "panel-red.png",
+    "robloxAssetId": ""
+  },
+  "panelGold": {
+    "file": "panel-gold.png",
+    "robloxAssetId": ""
+  },
+  "closeButton": {
+    "file": "close-button.png",
+    "robloxAssetId": ""
+  },
+  "toggleOn": {
+    "file": "toggle-on.png",
+    "robloxAssetId": ""
+  },
+  "toggleOff": {
+    "file": "toggle-off.png",
+    "robloxAssetId": ""
+  },
+  "buyButton": {
+    "file": "buy-button.png",
+    "robloxAssetId": ""
+  },
+  "currencyBarCoins": {
+    "file": "currency-bar-coins.png",
+    "robloxAssetId": ""
+  },
+  "currencyBarGems": {
+    "file": "currency-bar-gems.png",
+    "robloxAssetId": ""
+  }
+}
